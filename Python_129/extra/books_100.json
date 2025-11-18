@@ -1,0 +1,947 @@
+[
+    {
+        "bookId": "1CFKIB",
+        "bookName": "Echoes of the Past",
+        "bookAuthor": "Charlotte Hall",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "FC0ZLC",
+        "bookName": "Beneath the Surface",
+        "bookAuthor": "David Johnson",
+        "rackNumber": 8,
+        "availability": true,
+        "bookCount": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "WA7JDZ",
+        "bookName": "The Silent Witness",
+        "bookAuthor": "Ava Harris",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 11,
+        "borrowers": []
+    },
+    {
+        "bookId": "XKRVWL",
+        "bookName": "Shadows of the Mind",
+        "bookAuthor": "Ethan Walker",
+        "rackNumber": 7,
+        "availability": true,
+        "bookCount": 4,
+        "borrowers": []
+    },
+    {
+        "bookId": "0ZDMG6",
+        "bookName": "Secrets of the Ancients",
+        "bookAuthor": "John Smith",
+        "rackNumber": 1,
+        "availability": true,
+        "bookCount": 5,
+        "borrowers": []
+    },
+    {
+        "bookId": "AH52ZL",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Amelia King",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 1,
+        "borrowers": []
+    },
+    {
+        "bookId": "YPUBWM",
+        "bookName": "The Hidden Truth",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": 20,
+        "availability": true,
+        "bookCount": 7,
+        "borrowers": []
+    },
+    {
+        "bookId": "0SPKCL",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "Emily Carter",
+        "rackNumber": 7,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "HHE2ZY",
+        "bookName": "Secrets of the Ancients",
+        "bookAuthor": "Emily Carter",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 12,
+        "borrowers": []
+    },
+    {
+        "bookId": "8UJYA0",
+        "bookName": "Echoes of the Past",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 19,
+        "borrowers": []
+    },
+    {
+        "bookId": "Z8GKV1",
+        "bookName": "Echoes of the Past",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": 7,
+        "availability": true,
+        "bookCount": 7,
+        "borrowers": []
+    },
+    {
+        "bookId": "2QO1TN",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Ethan Walker",
+        "rackNumber": 6,
+        "availability": true,
+        "bookCount": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "GRG6ZP",
+        "bookName": "The Lost City",
+        "bookAuthor": "Harper Adams",
+        "rackNumber": 5,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "O98DVB",
+        "bookName": "The Enigma Code",
+        "bookAuthor": "Benjamin Scott",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 9,
+        "borrowers": []
+    },
+    {
+        "bookId": "YII46T",
+        "bookName": "Vanished Without a Trace",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 11,
+        "borrowers": []
+    },
+    {
+        "bookId": "H5FG5U",
+        "bookName": "Secrets of the Ancients",
+        "bookAuthor": "Sophia Brown",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "G0MUBS",
+        "bookName": "Beneath the Surface",
+        "bookAuthor": "Sophia Brown",
+        "rackNumber": 2,
+        "availability": true,
+        "bookCount": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "MAECGM",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Alexander Young",
+        "rackNumber": 19,
+        "availability": true,
+        "bookCount": 1,
+        "borrowers": []
+    },
+    {
+        "bookId": "RQ48QC",
+        "bookName": "Beneath the Surface",
+        "bookAuthor": "Sophia Brown",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 15,
+        "borrowers": []
+    },
+    {
+        "bookId": "CMTPIN",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "Ava Harris",
+        "rackNumber": 9,
+        "availability": true,
+        "bookCount": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "WY52MG",
+        "bookName": "Beyond the Horizon",
+        "bookAuthor": "Ethan Walker",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 5,
+        "borrowers": []
+    },
+    {
+        "bookId": "ERGY7Y",
+        "bookName": "The Lost City",
+        "bookAuthor": "Ava Harris",
+        "rackNumber": 19,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "ORAXA0",
+        "bookName": "Shadows of the Mind",
+        "bookAuthor": "Isabella Robinson",
+        "rackNumber": 19,
+        "availability": true,
+        "bookCount": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "CPNXAG",
+        "bookName": "Fragments of Time",
+        "bookAuthor": "Charlotte Hall",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 19,
+        "borrowers": []
+    },
+    {
+        "bookId": "3PITRY",
+        "bookName": "The Celestial Prophecy",
+        "bookAuthor": "Ava Harris",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "WFOI2F",
+        "bookName": "The Final Chapter",
+        "bookAuthor": "James Williams",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 5,
+        "borrowers": []
+    },
+    {
+        "bookId": "VVF00X",
+        "bookName": "The Lost City",
+        "bookAuthor": "Alexander Young",
+        "rackNumber": 9,
+        "availability": true,
+        "bookCount": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "HLIXCZ",
+        "bookName": "Beneath the Surface",
+        "bookAuthor": "Mason Clark",
+        "rackNumber": 13,
+        "availability": true,
+        "bookCount": 5,
+        "borrowers": []
+    },
+    {
+        "bookId": "5BIXDL",
+        "bookName": "The Enigma Code",
+        "bookAuthor": "Harper Adams",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 9,
+        "borrowers": []
+    },
+    {
+        "bookId": "F2LH0J",
+        "bookName": "Secrets of the Ancients",
+        "bookAuthor": "James Williams",
+        "rackNumber": 7,
+        "availability": true,
+        "bookCount": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "OA691T",
+        "bookName": "Shadows of the Mind",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "S5PQFH",
+        "bookName": "The Forbidden Realm",
+        "bookAuthor": "Emily Carter",
+        "rackNumber": 1,
+        "availability": true,
+        "bookCount": 4,
+        "borrowers": []
+    },
+    {
+        "bookId": "X1DCCG",
+        "bookName": "The Final Chapter",
+        "bookAuthor": "Amelia King",
+        "rackNumber": 11,
+        "availability": true,
+        "bookCount": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "1EQ9XM",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Harper Adams",
+        "rackNumber": 10,
+        "availability": true,
+        "bookCount": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "YXQ67Y",
+        "bookName": "Beyond the Horizon",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "SDWVUC",
+        "bookName": "The Silent Witness",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 14,
+        "borrowers": []
+    },
+    {
+        "bookId": "MWZ2TL",
+        "bookName": "The Silent Witness",
+        "bookAuthor": "Harper Adams",
+        "rackNumber": 6,
+        "availability": true,
+        "bookCount": 7,
+        "borrowers": []
+    },
+    {
+        "bookId": "1FXQEY",
+        "bookName": "Vanished Without a Trace",
+        "bookAuthor": "James Williams",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 1,
+        "borrowers": []
+    },
+    {
+        "bookId": "JKEO1A",
+        "bookName": "The Silent Witness",
+        "bookAuthor": "Charlotte Hall",
+        "rackNumber": 14,
+        "availability": true,
+        "bookCount": 7,
+        "borrowers": []
+    },
+    {
+        "bookId": "9Y5ZTB",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Ava Harris",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 13,
+        "borrowers": []
+    },
+    {
+        "bookId": "KRCMCS",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 11,
+        "borrowers": []
+    },
+    {
+        "bookId": "LSRWD1",
+        "bookName": "The Celestial Prophecy",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 20,
+        "borrowers": []
+    },
+    {
+        "bookId": "XXTKAI",
+        "bookName": "Echoes of the Past",
+        "bookAuthor": "Benjamin Scott",
+        "rackNumber": 18,
+        "availability": true,
+        "bookCount": 2,
+        "borrowers": []
+    },
+    {
+        "bookId": "19PY3H",
+        "bookName": "The Celestial Prophecy",
+        "bookAuthor": "Emily Carter",
+        "rackNumber": 12,
+        "availability": true,
+        "bookCount": 9,
+        "borrowers": []
+    },
+    {
+        "bookId": "66D7T7",
+        "bookName": "Whispers in the Dark",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 17,
+        "borrowers": []
+    },
+    {
+        "bookId": "JHIRJ2",
+        "bookName": "Beneath the Surface",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 14,
+        "borrowers": []
+    },
+    {
+        "bookId": "L49XVG",
+        "bookName": "Beyond the Horizon",
+        "bookAuthor": "Isabella Robinson",
+        "rackNumber": 11,
+        "availability": true,
+        "bookCount": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "TYNACK",
+        "bookName": "The Lost City",
+        "bookAuthor": "Daniel White",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "NW04VY",
+        "bookName": "The Lost City",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": 16,
+        "availability": true,
+        "bookCount": 4,
+        "borrowers": []
+    },
+    {
+        "bookId": "BAMK0Z",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Emily Carter",
+        "rackNumber": 19,
+        "availability": true,
+        "bookCount": 7,
+        "borrowers": []
+    },
+    {
+        "bookId": "J41TE5",
+        "bookName": "Beneath the Surface",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": 2,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "UWP6IJ",
+        "bookName": "Shadows of the Mind",
+        "bookAuthor": "Isabella Robinson",
+        "rackNumber": 4,
+        "availability": true,
+        "bookCount": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "86OUFQ",
+        "bookName": "The Celestial Prophecy",
+        "bookAuthor": "Ava Harris",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 17,
+        "borrowers": []
+    },
+    {
+        "bookId": "WJD9FQ",
+        "bookName": "The Celestial Prophecy",
+        "bookAuthor": "Amelia King",
+        "rackNumber": 13,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "543AM9",
+        "bookName": "Winds of Destiny",
+        "bookAuthor": "Ava Harris",
+        "rackNumber": 3,
+        "availability": true,
+        "bookCount": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "1QZGPZ",
+        "bookName": "Echoes of the Past",
+        "bookAuthor": "Michael Anderson",
+        "rackNumber": 13,
+        "availability": true,
+        "bookCount": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "RP4ZNU",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Emily Carter",
+        "rackNumber": 13,
+        "availability": true,
+        "bookCount": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "YYEEGX",
+        "bookName": "Echoes of the Past",
+        "bookAuthor": "Isabella Robinson",
+        "rackNumber": 5,
+        "availability": true,
+        "bookCount": 1,
+        "borrowers": []
+    },
+    {
+        "bookId": "8MAMT3",
+        "bookName": "The Last Oracle",
+        "bookAuthor": "Mia Lewis",
+        "rackNumber": 6,
+        "availability": true,
+        "bookCount": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "X4F8GP",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 11,
+        "borrowers": []
+    },
+    {
+        "bookId": "FN7HFA",
+        "bookName": "The Last Oracle",
+        "bookAuthor": "Michael Anderson",
+        "rackNumber": 15,
+        "availability": true,
+        "bookCount": 7,
+        "borrowers": []
+    },
+    {
+        "bookId": "4061P6",
+        "bookName": "The Enigma Code",
+        "bookAuthor": "Mia Lewis",
+        "rackNumber": 10,
+        "availability": true,
+        "bookCount": 7,
+        "borrowers": []
+    },
+    {
+        "bookId": "7MT6LY",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "Ava Harris",
+        "rackNumber": 9,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "NHF00G",
+        "bookName": "The Final Chapter",
+        "bookAuthor": "Mason Clark",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 9,
+        "borrowers": []
+    },
+    {
+        "bookId": "AWVAR7",
+        "bookName": "Vanished Without a Trace",
+        "bookAuthor": "Olivia Taylor",
+        "rackNumber": 13,
+        "availability": true,
+        "bookCount": 4,
+        "borrowers": []
+    },
+    {
+        "bookId": "R5YOI0",
+        "bookName": "Beyond the Horizon",
+        "bookAuthor": "Charlotte Hall",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 13,
+        "borrowers": []
+    },
+    {
+        "bookId": "9ELEHH",
+        "bookName": "The Forbidden Realm",
+        "bookAuthor": "John Smith",
+        "rackNumber": 6,
+        "availability": true,
+        "bookCount": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "R7KVUG",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Charlotte Hall",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 5,
+        "borrowers": []
+    },
+    {
+        "bookId": "LKXAAZ",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "Amelia King",
+        "rackNumber": 7,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "BB0Y3S",
+        "bookName": "Vanished Without a Trace",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": 8,
+        "availability": true,
+        "bookCount": 1,
+        "borrowers": []
+    },
+    {
+        "bookId": "4I5U9Y",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "Isabella Robinson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 16,
+        "borrowers": []
+    },
+    {
+        "bookId": "81PZZC",
+        "bookName": "The Celestial Prophecy",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 5,
+        "borrowers": []
+    },
+    {
+        "bookId": "3R7P3T",
+        "bookName": "Winds of Destiny",
+        "bookAuthor": "Isabella Robinson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 12,
+        "borrowers": []
+    },
+    {
+        "bookId": "VDVZ0D",
+        "bookName": "Vanished Without a Trace",
+        "bookAuthor": "Benjamin Scott",
+        "rackNumber": 7,
+        "availability": true,
+        "bookCount": 9,
+        "borrowers": []
+    },
+    {
+        "bookId": "BFNGJ4",
+        "bookName": "Echoes of the Past",
+        "bookAuthor": "Isabella Robinson",
+        "rackNumber": 20,
+        "availability": true,
+        "bookCount": 9,
+        "borrowers": []
+    },
+    {
+        "bookId": "DVN9FL",
+        "bookName": "Vanished Without a Trace",
+        "bookAuthor": "Mason Clark",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 12,
+        "borrowers": []
+    },
+    {
+        "bookId": "MX7EAW",
+        "bookName": "The Glass Fortress",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": 9,
+        "availability": true,
+        "bookCount": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "GRV22E",
+        "bookName": "Secrets of the Ancients",
+        "bookAuthor": "Liam Thompson",
+        "rackNumber": 9,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "TR843S",
+        "bookName": "The Forbidden Realm",
+        "bookAuthor": "David Johnson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 18,
+        "borrowers": []
+    },
+    {
+        "bookId": "LLL7PP",
+        "bookName": "Winds of Destiny",
+        "bookAuthor": "Daniel White",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 5,
+        "borrowers": []
+    },
+    {
+        "bookId": "GVDU0K",
+        "bookName": "Whispers in the Dark",
+        "bookAuthor": "Ethan Walker",
+        "rackNumber": 11,
+        "availability": true,
+        "bookCount": 3,
+        "borrowers": []
+    },
+    {
+        "bookId": "7HWQQJ",
+        "bookName": "The Silent Witness",
+        "bookAuthor": "Charlotte Hall",
+        "rackNumber": 8,
+        "availability": true,
+        "bookCount": 1,
+        "borrowers": []
+    },
+    {
+        "bookId": "SPW219",
+        "bookName": "The Crimson Key",
+        "bookAuthor": "James Williams",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 4,
+        "borrowers": []
+    },
+    {
+        "bookId": "PSI6CH",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "Amelia King",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 19,
+        "borrowers": []
+    },
+    {
+        "bookId": "U9JAKM",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "Alexander Young",
+        "rackNumber": 15,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "D5THP8",
+        "bookName": "Beneath the Surface",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 14,
+        "borrowers": []
+    },
+    {
+        "bookId": "ROWQME",
+        "bookName": "Echoes of the Past",
+        "bookAuthor": "Emma Martinez",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 12,
+        "borrowers": []
+    },
+    {
+        "bookId": "0VEV8V",
+        "bookName": "The Forbidden Realm",
+        "bookAuthor": "Benjamin Scott",
+        "rackNumber": 16,
+        "availability": true,
+        "bookCount": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "D33VEN",
+        "bookName": "Fragments of Time",
+        "bookAuthor": "Olivia Taylor",
+        "rackNumber": 7,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "FXPC7C",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "Sophia Brown",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 8,
+        "borrowers": []
+    },
+    {
+        "bookId": "VKV2NT",
+        "bookName": "Fragments of Time",
+        "bookAuthor": "Mia Lewis",
+        "rackNumber": 10,
+        "availability": true,
+        "bookCount": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "OFXS7N",
+        "bookName": "The Silent Witness",
+        "bookAuthor": "Amelia King",
+        "rackNumber": 9,
+        "availability": true,
+        "bookCount": 7,
+        "borrowers": []
+    },
+    {
+        "bookId": "T6V2AP",
+        "bookName": "Beneath the Surface",
+        "bookAuthor": "Benjamin Scott",
+        "rackNumber": 17,
+        "availability": true,
+        "bookCount": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "MXL2LO",
+        "bookName": "Winds of Destiny",
+        "bookAuthor": "Ethan Walker",
+        "rackNumber": 8,
+        "availability": true,
+        "bookCount": 10,
+        "borrowers": []
+    },
+    {
+        "bookId": "6O0UXC",
+        "bookName": "Whispers in the Dark",
+        "bookAuthor": "Mia Lewis",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 14,
+        "borrowers": []
+    },
+    {
+        "bookId": "19N1B6",
+        "bookName": "The Silent Witness",
+        "bookAuthor": "Benjamin Scott",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 13,
+        "borrowers": []
+    },
+    {
+        "bookId": "U2ETM6",
+        "bookName": "The Celestial Prophecy",
+        "bookAuthor": "James Williams",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 18,
+        "borrowers": []
+    },
+    {
+        "bookId": "JJZ13M",
+        "bookName": "Secrets of the Ancients",
+        "bookAuthor": "Ethan Walker",
+        "rackNumber": 10,
+        "availability": true,
+        "bookCount": 6,
+        "borrowers": []
+    },
+    {
+        "bookId": "M2QNTX",
+        "bookName": "A Tale of Two Worlds",
+        "bookAuthor": "David Johnson",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 18,
+        "borrowers": []
+    },
+    {
+        "bookId": "L1DGIL",
+        "bookName": "The Crimson Key",
+        "bookAuthor": "Sophia Brown",
+        "rackNumber": null,
+        "availability": false,
+        "bookCount": 0,
+        "designatedRackNumber": 13,
+        "borrowers": []
+    }
+]

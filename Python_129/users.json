@@ -1,0 +1,20 @@
+[
+    {
+        "userId": "e015a7be-19e7-4a32-a1c8-48f233b99f05",
+        "username": "hemangi",
+        "password": "123",
+        "borrowedBooks": [
+            {
+                "transactionId": "7b9501be-3216-4374-87d1-26b945dec5b5",
+                "bookId": "I7J8K9",
+                "bookName": "The Hobbit",
+                "borrowedDate": "2025-03-10",
+                "returnedDate": null
+            }
+        ],
+        "reservations": [
+            "D4E5F6"
+        ],
+        "currentlyBorrowedBook": 1
+    }
+]

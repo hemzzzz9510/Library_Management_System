@@ -1,0 +1,22 @@
+[
+    {
+        "userId": "9a691ada-f7a0-4c78-bfe8-ee389e283510",
+        "username": "yashuLib",
+        "password": "libyashu",
+        "borrowedBooks": [
+            {
+                "transactionId": "abcdef",
+                "bookId": "book1",
+                "borrowedDate": "2025-01-08",
+                "returenedDate": "2025-01-15"
+            },
+            {
+                "transactionId": "fhigkl",
+                "bookId": "book2",
+                "borrowedDate": "2025-02-08",
+                "returenedDate": "2025-02-08"
+            }
+        ],
+        "currentlyBorrowedBook": 0
+    }
+]
